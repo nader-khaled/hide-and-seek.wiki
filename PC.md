@@ -1,0 +1,2 @@
+the PC version of the game will have the generic controls as most fps game played on the PC where W/A/S/D are the buttons used to move the player, 
+l-Ctrl is for crouching and holding it will make you go prone and the space bar will allow you to jump
