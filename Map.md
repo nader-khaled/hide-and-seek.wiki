@@ -1,0 +1,2 @@
+the map will have a lot of hiding spots but not all of the hiding spots will be equally as good as others some of them will me hard to find making it a better hiding spot and some of them will be easy to reach but it would make it easier for the [seeking team](teams) to find you 
+as a beginner you wouldn't be able to see the good spots around the map, but after playing the game for a while you'll gain map knowledge the more you play keeping the game interesting for the long run
