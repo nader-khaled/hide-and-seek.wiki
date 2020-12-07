@@ -1,0 +1,1 @@
+the game will be first person making it harder for both teams because they will only be able to see where they are facing, making the gameplay intense and harder for both teams
