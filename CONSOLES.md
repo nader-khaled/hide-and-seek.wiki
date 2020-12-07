@@ -1,0 +1,1 @@
+for the consoles (playstation/xbox) both will use the left joystick to move and the right joystick to face a certain direction
