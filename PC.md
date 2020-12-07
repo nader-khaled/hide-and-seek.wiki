@@ -1,3 +1,3 @@
 the PC version of the game will have the generic controls as most [first person](first-person) game played on the PC where W/A/S/D are the buttons used to move the player, 
 L-Ctrl is for crouching and holding it will make you go prone and the space bar will allow you to jump and the mouse to look around
-as for players from the [seeking team](teams) they can right click on the mouse to [tag](tagging) a player from the [hiding team](teams).
+as for players from the [seeking team](teams) they can left click on the mouse to [tag](tagging) a player from the [hiding team](teams).
